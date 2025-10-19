@@ -1,0 +1,56 @@
+name: tt-llm
+channels:
+  - pytorch
+  - conda-forge
+  - defaults
+dependencies:
+  # Core Python and system packages
+  - python=3.11
+  - pip
+  - setuptools
+  - wheel
+  
+  # Core scientific computing
+  - numpy
+  - scipy
+  - pandas
+  - matplotlib
+  - seaborn
+  - scikit-learn
+  - scikit-image
+  
+  # Computer vision and image processing
+  - opencv
+  - pillow
+  - imageio
+  - ffmpeg
+  
+  # Jupyter and development tools
+  - jupyter
+  - jupyterlab
+  - ipython
+  - ipykernel
+  - notebook
+  
+  # Data processing and utilities
+  - requests
+  - pyyaml
+  - tqdm
+  - psutil
+  - beautifulsoup4
+  - lxml
+  
+  # PyTorch CPU-only stack
+  - pytorch-cpu
+  - torchvision-cpu
+  - torchaudio-cpu
+  
+  # Additional ML libraries
+  - ultralytics
+  
+  # System libraries for Linux
+  - libgcc-ng
+  - libstdcxx-ng
+  - libgomp
+  - openblas
+  - libopenblas
